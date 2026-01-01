@@ -1,0 +1,402 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body  {
+    background-color: #1e1e1e;
+    font-family: sans-serif;
+    color: #a0a0a0;
+    line-height:1.6;
+}
+.main-container{
+    display: grid;
+    max-width: 1200px;
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+    margin: auto;
+    margin-top:50px;
+    
+    
+}  
+.sidebar{
+    height: 90vh;
+    background-color: #2a2a2a; 
+    border-radius: 16px;
+    border: 2px solid #3e3e3e;
+    padding: 40px;
+    position: sticky;
+    top: 40px;
+    
+     
+}
+.main-content{
+          
+    background-color: #2a2a2a; 
+    border-radius: 16px;
+    border: 2px solid #3e3e3e;
+    padding: 40px;
+}
+.profile img{
+    height: 120px; 
+    width: 120px;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+.profile h2{
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 10px;
+    color:  #cfe2e6;
+    
+}
+.profile{
+    text-align:center;
+
+
+}
+
+.profile p{
+   
+    padding: 5px 15px;
+    color: #FFBF00;
+    border: 1px solid #3a3a3a;
+    font-size:0.8rem;
+    border-radius: 10px;
+
+    display: inline;
+    
+}
+.contact{
+
+    margin-top: 20px;
+    border-top: 3px solid #3a3a3a;
+    padding-top: 5px;
+}
+.value{
+    color: #a0a0a0;
+    margin-left: 50px;
+    font-size: 0.8rem;
+    
+
+}
+.level{
+    font-weight: 500;
+    font-size: 0.8rem;
+    color: #a0a0a0;
+    margin-left: 50px;
+     
+}
+.social-media{
+    margin-top: 20px;
+    border-top: 3px solid #3a3a3a;
+    padding-top: 5px;
+    text-align: center;
+    
+
+}
+.social-media img{
+    height: 24px;
+    width: 24px;
+    margin-left: 20px;
+    margin-top: 20px;
+    filter: grayscale(1)invert(0.1);
+    transition: filter 0.3s ease, transform 0.4s ease;
+
+
+}
+.social-media img:hover{
+     filter: grayscale(0)invert(0 );
+     transform: scale(1.2);
+}
+#navigation{
+  
+    border-bottom: 3px solid #3a3a3a;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 40px;
+     
+}
+nav a{
+    text-decoration: none;
+    font-weight: 500;
+    color: #a0a0a0;
+    transition: color 0.3 ease;
+    
+}
+.active{
+    color: #FFBF00;
+}
+nav a:hover{
+    color: #00b3ffca;
+}
+.heading{
+      color: #e0e0e0;
+      font-size: 2rem;
+      margin-bottom: 15px;
+}
+.line{
+    width: 110px;
+    height: 5px;
+    margin-bottom: 15px;
+    background-color: #FFBF00;
+    border-radius: 2px;
+}
+.content{
+    text-align: justify;
+}
+.grid-container{
+    display: grid ;
+    grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+    gap: 40px ;
+}
+.item{
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #3a3a3a;
+    background-color: #1e1e1e;
+    text-align: center;
+
+}
+.item img{
+    height: 48px;
+    width: 48px;
+    filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg)brightness(110%)contrast(101%);
+    margin-bottom: 15px;
+    margin-top: 20px;
+    transition: transform 0.3s ease,box-shadow 0.3 ease;
+}
+.item h3{
+    font-size: 1rem;
+    font-weight: 500;
+}
+.item:hover{
+    transform: scale(1.1); 
+    box-shadow: 0px 0px 10px 5px rgba(0,0,0,0.3);
+     
+
+}
+#education{
+    margin-top: 30px;
+    position: relative;
+}
+.edfirst{
+    margin-top: 10px;
+}
+#education h3{
+    color: #FACC15;
+}
+#education p{
+    color: #a0a0a0;
+     margin-top: 10px;
+}
+
+.year{
+    color:#94A3B8;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+.goal{
+    height: 15px;
+    width: 15px ;
+    border-radius: 50%;
+    border: 3px solid yellow;
+    position: absolute;
+    top: 13px;
+    left: 0px; 
+    z-index: 5;
+}
+.edfirst,.edsecond{
+    position: relative;
+    padding-left: 25px;
+}
+.liner{
+    position: absolute;
+    width: 2px;
+    border: 2px solid #3a3a3a;
+    top: 100px;
+    bottom:0px;
+    margin-left: 6px;
+}
+
+.connect{
+   
+    margin-top: 20px;
+    border: none;
+    background-color: transparent;
+    
+ 
+
+}
+
+   
+   
+   
+  
+
+
+.box,
+textarea{
+    width:100%;
+    background-color: #1e1e1e;   /* body / inner bg */
+    border: 2px solid #3a3a3a;
+    color: #a0a0a0;
+
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+textarea{
+    resize: none;
+}
+.btn{
+    margin-top: 15px;
+    padding: 12px 30px;
+    background-color: #FFBF00;
+    color: #1e1e1e;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn:hover{
+    background-color: #facc15;
+    transform: scale(1.05);
+}
+/* @media screen and (max-width:1200px) {
+    .main-container{
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .sidebar{
+        position: static;
+        height: auto;
+    }
+}
+
+@media screen and (max-width:750px) {
+    .main-container{
+        grid-template-columns: 0.8fr;
+       
+    }
+
+    #navigation nav {
+       
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .sidebar{
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+    }
+    .profile h2{
+        font-size:0.8rem;
+    }
+    .profile p{
+        font-size: 0.5rem;
+        
+    }
+}
+ */
+ /* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets & small laptops */
+@media (max-width: 1024px) {
+    .main-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .sidebar {
+        position: static;
+        height: auto;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 15px;
+    }
+
+    .sidebar,
+    .main-content {
+        padding: 25px;
+    }
+
+    .profile img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .profile h2 {
+        font-size: 1.2rem;
+    }
+
+    .profile p {
+        font-size: 0.7rem;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .grid-container {
+        gap: 25px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+    .sidebar,
+    .main-content {
+        padding: 20px;
+    }
+
+    .profile h2 {
+        font-size: 1rem;
+    }
+
+    .profile p {
+        font-size: 0.6rem;
+    }
+
+    .heading {
+        font-size: 1.3rem;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+    }
+
+    .social-media img {
+        margin-left: 10px;
+        height: 20px;
+        width: 20px;
+    }
+}
+
